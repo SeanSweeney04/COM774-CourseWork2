@@ -1,0 +1,9 @@
+{
+  "input_data": {
+    "columns": ["caller_id", "opened_by", "location", "category", "subcategory",
+                "u_symptom", "assignment_group", "assigned_to", "impact", "urgency",
+                "priority", "hour", "weekday", "unassigned", "no_group", "out_of_hours"],
+    "data": [["Unknown", "Unknown", "Unknown", "Unknown", "Unknown",
+              "Unknown", "Unknown", "Unknown", 2, 2, 3, 10, 2, true, false, false]]
+  }
+}

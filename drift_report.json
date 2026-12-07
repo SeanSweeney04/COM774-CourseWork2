@@ -1,0 +1,90 @@
+{
+  "drifted_features": [
+    "priority",
+    "opened_by",
+    "hour",
+    "assigned_to"
+  ],
+  "report": [
+    {
+      "feature": "priority",
+      "psi": 2.3892,
+      "status": "drift"
+    },
+    {
+      "feature": "opened_by",
+      "psi": 0.8619,
+      "status": "drift"
+    },
+    {
+      "feature": "hour",
+      "psi": 0.5534,
+      "status": "drift"
+    },
+    {
+      "feature": "assigned_to",
+      "psi": 0.3128,
+      "status": "drift"
+    },
+    {
+      "feature": "assignment_group",
+      "psi": 0.2404,
+      "status": "watch"
+    },
+    {
+      "feature": "no_group",
+      "psi": 0.1915,
+      "status": "watch"
+    },
+    {
+      "feature": "subcategory",
+      "psi": 0.1713,
+      "status": "watch"
+    },
+    {
+      "feature": "category",
+      "psi": 0.1361,
+      "status": "watch"
+    },
+    {
+      "feature": "caller_id",
+      "psi": 0.1093,
+      "status": "watch"
+    },
+    {
+      "feature": "u_symptom",
+      "psi": 0.1076,
+      "status": "watch"
+    },
+    {
+      "feature": "location",
+      "psi": 0.0626,
+      "status": "ok"
+    },
+    {
+      "feature": "unassigned",
+      "psi": 0.0267,
+      "status": "ok"
+    },
+    {
+      "feature": "out_of_hours",
+      "psi": 0.0039,
+      "status": "ok"
+    },
+    {
+      "feature": "weekday",
+      "psi": 0.0022,
+      "status": "ok"
+    },
+    {
+      "feature": "urgency",
+      "psi": 0.0006,
+      "status": "ok"
+    },
+    {
+      "feature": "impact",
+      "psi": 0.0002,
+      "status": "ok"
+    }
+  ]
+}

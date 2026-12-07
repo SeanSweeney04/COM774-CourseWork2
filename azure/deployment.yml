@@ -1,0 +1,9 @@
+$schema: https://azuremlschemas.azureedge.net/latest/managedOnlineDeployment.schema.json
+name: blue
+endpoint_name: incident-sla-seansw
+model: azureml:incident-sla-model:1
+environment:
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:latest
+  conda_file: serving-env.yml
+instance_type: Standard_DS2_v2
+instance_count: 1

@@ -1,0 +1,13 @@
+name: incident-sla-serving
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - azureml-inference-server-http
+      - azureml-ai-monitoring
+      - mlflow==2.22.5
+      - scikit-learn==1.9.1
+      - pandas==2.3.3
+      - numpy==2.4.6
