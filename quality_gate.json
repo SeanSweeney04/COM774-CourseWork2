@@ -1,0 +1,6 @@
+{
+  "min_roc_auc": 0.75,
+  "min_f1": 0.75,
+  "max_drop": 0.02,
+  "reference": {"roc_auc": 0.8091, "f1": 0.8011}
+}
