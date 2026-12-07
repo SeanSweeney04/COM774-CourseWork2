@@ -1,0 +1,11 @@
+name: incident-sla
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - pandas
+      - scikit-learn
+      - "mlflow>=2.14,<3"
+      - azureml-mlflow

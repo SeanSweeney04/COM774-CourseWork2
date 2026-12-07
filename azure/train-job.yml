@@ -1,0 +1,26 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+display_name: baseline-v1
+experiment_name: incident-sla
+description: Train one pipeline iteration on the registered incidents-clean data asset.
+
+# Project root (this file lives in azure/, so ../ is the folder that holds src/).
+# Anything listed in .amlignore is left out of the upload.
+code: ../
+
+command: >-
+  python -m src.train
+  --data ${{inputs.data}}
+  --model ${{inputs.model_kind}}
+
+inputs:
+  data:
+    type: uri_file
+    path: azureml:incidents-clean:1
+    mode: download
+  model_kind: baseline
+
+environment:
+  image: mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04
+  conda_file: conda.yml
+
+compute: azureml:cpu-cluster

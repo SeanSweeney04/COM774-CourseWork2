@@ -1,0 +1,7 @@
+pandas>=2.2
+scikit-learn>=1.5
+mlflow>=2.14
+azureml-mlflow>=1.57
+azure-ai-ml>=1.19
+azure-identity>=1.17
+pytest>=8.0

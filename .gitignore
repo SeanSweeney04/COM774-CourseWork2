@@ -1,2 +1,9 @@
 data/*.csv
 config.json
+.venv/
+data/
+mlruns/
+__pycache__/
+.pytest_cache/
+config.json
+*.csv
