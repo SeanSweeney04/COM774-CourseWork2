@@ -1,24 +1,12 @@
 {
   "drifted_features": [
-    "priority",
     "opened_by",
-    "hour",
     "assigned_to"
   ],
   "report": [
     {
-      "feature": "priority",
-      "psi": 2.3892,
-      "status": "drift"
-    },
-    {
       "feature": "opened_by",
       "psi": 0.8619,
-      "status": "drift"
-    },
-    {
-      "feature": "hour",
-      "psi": 0.5534,
       "status": "drift"
     },
     {
@@ -67,6 +55,11 @@
       "status": "ok"
     },
     {
+      "feature": "hour",
+      "psi": 0.0127,
+      "status": "ok"
+    },
+    {
       "feature": "out_of_hours",
       "psi": 0.0039,
       "status": "ok"
@@ -79,6 +72,11 @@
     {
       "feature": "urgency",
       "psi": 0.0006,
+      "status": "ok"
+    },
+    {
+      "feature": "priority",
+      "psi": 0.0004,
       "status": "ok"
     },
     {
